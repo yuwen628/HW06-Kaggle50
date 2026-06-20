@@ -2,6 +2,10 @@
 
 這是一個以 Kaggle `50_Startups` 為主題的 Streamlit 互動式教學網站，用來介紹多元線性迴歸、特徵選擇，以及 RMSE 與 R-squared 等模型評估指標。
 
+## 線上 Demo
+
+[開啟 Streamlit Demo](https://hw06-kaggle50-2pytjberygqhnnrbzndrvk.streamlit.app/)
+
 ## 網站功能
 
 - **首頁**：介紹資料欄位、學習目標與建模流程。
@@ -51,6 +55,7 @@ python generate_performance_chart.py
 ## 主要套件
 
 - Streamlit
+- PyMuPDF
 - NumPy
 - pandas
 - Matplotlib
